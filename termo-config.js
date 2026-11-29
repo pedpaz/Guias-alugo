@@ -479,3 +479,19 @@ window.UNIDADES["FB-2007A"] = { predio: "FR Bueno", unidade: "Apto 2007A", bairr
   checkin: "15h", checkout: "12h",
   acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
   guia: "guia-fr-bueno-2007A.html" };
+
+/* FR Bueno 2003A (Gilles, 29/11/2026): 2 suítes queen + sala de TV com sofá-cama de casal. */
+window.UNIDADES["FB-2003A"] = { predio: "FR Bueno", unidade: "Apto 2003A", bairro: "Setor Bueno",
+  endereco: "Av. T-9, nº 728, Setor Bueno, Goiânia/GO", capacidade: 6,
+  camas: { pt: ", em 2 suítes com cama queen e 1 sofá-cama de casal na sala de TV", en: ", in 2 en-suites with a queen bed each and 1 double sofa bed in the TV room", es: ", en 2 suites con cama queen cada una y 1 sofá cama de matrimonio en la sala de TV" },
+  checkin: "15h", checkout: "12h",
+  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
+  guia: "guia-fr-bueno-2003A.html" };
+
+/* FR Bueno 2003B (Gilles, 29/11/2026): 2 suítes queen, com lavanderia (máquina de lavar + secadora). */
+window.UNIDADES["FB-2003B"] = { predio: "FR Bueno", unidade: "Apto 2003B", bairro: "Setor Bueno",
+  endereco: "Av. T-9, nº 728, Setor Bueno, Goiânia/GO", capacidade: 4,
+  camas: { pt: ", em 2 suítes com cama queen", en: ", in 2 en-suites with a queen bed each", es: ", en 2 suites con cama queen cada una" },
+  checkin: "15h", checkout: "12h",
+  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
+  guia: "guia-fr-bueno-2003B.html" };
