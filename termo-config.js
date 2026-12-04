@@ -282,7 +282,7 @@ window.UNIDADES = {
   "CP-911":  Object.assign(crystal("Suíte 911", "fechadura"),  { capacidade: 3 }),
   "CP-209":  Object.assign(crystal("Suíte 209", "fechadura"),  { capacidade: 3 }),
   "CP-2413": crystal("Flat 2413", "cartao"),
-  "CP-1313": crystal("Flat 1313", "chave"),
+  "CP-1313": crystal("Flat 1313", "fechadura"),
   "CP-1113": crystal("Flat 1113", "cartao"),
 
   /* ---- Sidney Metropolitan ---- */

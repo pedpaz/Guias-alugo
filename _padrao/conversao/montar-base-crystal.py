@@ -22,7 +22,7 @@ UN = {
  '2413': dict(tipo='flat', andar=24, acesso='cartao', rede='Ap-2413', senha_wifi='flat2413', cap=4, help=False,
               camas=X('1 cama de casal + 2 camas de solteiro', '1 double bed + 2 single beds', '1 cama doble + 2 camas individuales'),
               fotos={'hero': 'f2413-hero', 'sala': 'f2413-a1', 'quarto': 'f2413-a2', 'cozinha': 'f2413-coz'}),
- '1313': dict(tipo='flat', andar=13, acesso='chave', rede='cristal', senha_wifi='crystal@2022', cap=4, help=False,
+ '1313': dict(tipo='flat', andar=13, acesso='senha', senha='1234*', rede='apto 1313', senha_wifi='39241200', cap=4, help=False,  # fechadura com senha e Wi-Fi novo (cadastro do sistema, 04/12/2026)
               camas=X('1 cama de casal + 2 camas de solteiro', '1 double bed + 2 single beds', '1 cama doble + 2 camas individuales'),
               fotos={'hero': 'f2413-hero', 'sala': 'f2413-a1', 'quarto': 'f2413-a2', 'cozinha': 'f2413-coz'}),
  '911':  dict(tipo='suite', andar=9, acesso='senha', senha='121345*', rede='Flat0911', senha_wifi='flat0911', cap=3, help=False,
@@ -116,8 +116,8 @@ def conteudo(n, U, L):
                         'Show a <b>photo ID</b>. The front desk checks your name against the list from the online check-in.',
                         'Presenta un <b>documento con foto</b>. La recepción confirma tu nombre en la lista que viene del check-in online.')] +
                      ([x(f'É ali mesmo que você recebe {acessa}.', f'That is where you get {acessa}.', f'Ahí mismo recibes {acessa}.')] if acessa else
-                      [x('O acesso à suíte é por senha — você sobe direto, sem nada para retirar.', 'The suite opens with a code — you go straight up, with nothing to pick up.',
-                         'La suite se abre con clave: subes directo, sin nada que retirar.')])),
+                      [x(f'O acesso {"à suíte" if sui else "ao apartamento"} é por senha — você sobe direto, sem nada para retirar.', f'The {"suite" if sui else "flat"} opens with a code — you go straight up, with nothing to pick up.',
+                         f'{"La suite" if sui else "El departamento"} se abre con clave: subes directo, sin nada que retirar.')])),
               dict(foto='lobby', h=x('A recepção', 'The front desk', 'La recepción'),
                    p=[x('Equipe disponível 24 horas para o que você precisar durante a estadia.', 'Staff available 24 hours for anything you need during your stay.',
                         'Equipo disponible las 24 horas para lo que necesites durante la estadía.')]),
@@ -129,11 +129,14 @@ def conteudo(n, U, L):
     if U['acesso'] == 'senha':
         s = U['senha']; dig = s.rstrip('*')
         dica911 = n == '911'
-        T['porta'] = dict(titulo=x('Entrar na suíte', 'Getting into the suite', 'Entrar a la suite'),
+        T['porta'] = dict(titulo=(x('Entrar na suíte', 'Getting into the suite', 'Entrar a la suite') if sui else x('Entrar no apartamento', 'Getting into the flat', 'Entrar al departamento')),
           sub=x(f'{andar} · senha da porta', f'{andar} · door code', f'{andar} · clave de la puerta'),
-          lead=x(f'Do lobby, suba pelo elevador até o {andar}. A suíte {n} fica <b>à direita do elevador</b>.',
+          lead=(x(f'Do lobby, suba pelo elevador até o {andar}. A suíte {n} fica <b>à direita do elevador</b>.',
                  f'From the lobby, take the lift to the {andar}. Suite {n} is <b>to the right of the lift</b>.',
-                 f'Desde el lobby, sube en ascensor al {andar}. La suite {n} está <b>a la derecha del ascensor</b>.'),
+                 f'Desde el lobby, sube en ascensor al {andar}. La suite {n} está <b>a la derecha del ascensor</b>.') if sui else
+                x(f'Do lobby, suba pelo elevador até o {andar}. O apartamento é o {n}.',
+                  f'From the lobby, take the lift to the {andar}. The flat is number {n}.',
+                  f'Desde el lobby, sube en ascensor al {andar}. El departamento es el {n}.')),
           blocos=[dict(dest=True, h=x('A senha da porta', 'The door code', 'La clave de la puerta'),
                        p=[x('A porta tem fechadura digital.', 'The door has a digital lock.', 'La puerta tiene cerradura digital.')], chave=s),
                   dict(h=x('A tecla de confirmar faz parte', 'The confirm key is part of it', 'La tecla de confirmar es parte de la clave'),
