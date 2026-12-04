@@ -113,11 +113,13 @@ def ui_crystal(n, suite):
                      'es': ('La suite', 'Cama, wifi, TV, baño y cocina', 'Entrar a la suite')}.items():
             ex[l]['topicos'].update({'ape': {'t': v[0], 's': v[1]}, 'entrar': {'t': v[2]}})
     return ui_unidade(tit, sub, 14, 11, extra=ex)
-def ui_sidney2(n, ala, andar, en_andar):
+def ui_sidney2(n, ala, andar, en_andar, eco=False):
     lado = {'T': ('esquerda', 'left', 'izquierda'), 'O': ('direita', 'right', 'derecha')}[ala]
     ex = {'pt': {'topicos': {'entrar': {'s': f'{andar}º andar, Ala {ala} · senha da porta'}}},
           'en': {'topicos': {'entrar': {'s': f'{en_andar} floor, wing {ala} · door code'}}},
           'es': {'topicos': {'entrar': {'s': f'Piso {andar}, ala {ala} · clave de la puerta'}}}}
+    if eco:  # 504T: HELP Smart no lugar do cartão de energia (Pedro, 04/12/2026)
+        for l in ex: ex[l]['topicos']['energia'] = {'s': CP_ECO[l]}
     return ui_unidade({'pt': f'{n} · Ala {ala}', 'en': f'{n} · Wing {ala}', 'es': f'{n} · Ala {ala}'}, 'Metropolitan Sidney · Jardim Goiás, Goiânia', 14, 11, extra=ex)
 
 def cp(n, tema_, suite): return dict(predio='Crystal Place', maps=CP_MAPS, arq=f'guia-crystal-{n}.html', base_ref='2d6f8c2', tema=tema_, ui=ui_crystal(n, suite))
@@ -185,7 +187,7 @@ UNIDADES = {
      ui=ui_unidade({'pt': 'Apto 503', 'en': 'Apt 503', 'es': 'Depto 503'}, {'pt': 'Torre Conquista · Winner Sport Life, Jardim Goiás', 'en': 'Conquista Tower · Winner Sport Life, Jardim Goiás', 'es': 'Torre Conquista · Winner Sport Life, Jardim Goiás'}, 15, 12,
         vaga_sub={'pt': 'Portão G2 · controle na mesa de jantar', 'en': 'Gate G2 · remote on the dining table', 'es': 'Portón G2 · control en la mesa del comedor'},
         extra={'pt': {'topicos': {'ape': {'s': 'Suítes, Alexa, cozinha e bar'}}}, 'en': {'topicos': {'ape': {'s': 'Suites, Alexa, kitchen and bar'}}}, 'es': {'topicos': {'ape': {'s': 'Suites, Alexa, cocina y bar'}}}})),
-  '504T': dict(predio='Metropolitan Sidney', arq='guia-sidney-504T.html', base_ref='c78e12d', tema='geometrico', ui=ui_sidney2('504', 'T', 5, '5th')),
+  '504T': dict(predio='Metropolitan Sidney', arq='guia-sidney-504T.html', base_ref='3ca0007', tema='geometrico', ui=ui_sidney2('504', 'T', 5, '5th', eco=True)),
   '1202O': dict(predio='Metropolitan Sidney', arq='guia-sidney-1202O.html', base_ref='003997a', tema='palha', ui=ui_sidney2('1202', 'O', 12, '12th')),
 }
 # 1202O: Wi-Fi por QR Code no modem (sem senha) — o card leva à explicação
