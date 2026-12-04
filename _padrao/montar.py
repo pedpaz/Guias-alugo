@@ -122,7 +122,7 @@ def ui_sidney2(n, ala, andar, en_andar, eco=False):
         for l in ex: ex[l]['topicos']['energia'] = {'s': CP_ECO[l]}
     return ui_unidade({'pt': f'{n} · Ala {ala}', 'en': f'{n} · Wing {ala}', 'es': f'{n} · Ala {ala}'}, 'Metropolitan Sidney · Jardim Goiás, Goiânia', 14, 11, extra=ex)
 
-def cp(n, tema_, suite): return dict(predio='Crystal Place', maps=CP_MAPS, arq=f'guia-crystal-{n}.html', base_ref='2d6f8c2', tema=tema_, ui=ui_crystal(n, suite))
+def cp(n, tema_, suite, ref='2d6f8c2'): return dict(predio='Crystal Place', maps=CP_MAPS, arq=f'guia-crystal-{n}.html', base_ref=ref, tema=tema_, ui=ui_crystal(n, suite))
 
 UNIDADES = {
   '501T': dict(predio='Metropolitan Sidney', arq='guia-sidney-501T.html', base_ref='ec0964c^', tema='veludo', ui=ui_sidney('T')),
@@ -170,7 +170,7 @@ UNIDADES = {
   '757': dict(predio='Blend Smart Style', arq='guia-blend-757.html', base_ref='5bb9d24', tema='dente',
      ui=ui_unidade('Blend 757', 'Blend Smart Style · Setor Marista, Goiânia', 15, 12,
         extra={'pt':{'heroChip':'1 quarto · até 5 hóspedes'},'en':{'heroChip':'1 bedroom · up to 5 guests'},'es':{'heroChip':'1 dormitorio · hasta 5 huéspedes'}})),
-  '1113': cp('1113', 'cristal', False), '2413': cp('2413', 'cristal', False), '1313': cp('1313', 'cristal', False),
+  '1113': cp('1113', 'cristal', False), '2413': cp('2413', 'cristal', False), '1313': cp('1313', 'cristal', False, 'b8bfaff'),  # fechadura com senha e Wi-Fi novo (04/12/2026)
   '911': cp('911', 'imperador', True), '209': cp('209', 'imperador', True),
   '1310': dict(predio='QS Marista', maps='https://maps.app.goo.gl/cJUTfjhT6uFq1ADb7', arq='guia-marista-1310.html', base_ref='c78e12d', tema='travertino',
      troca_dados=QS_VISITAS, ui=ui_unidade('Suíte 1310', 'QS Marista · Setor Marista, Goiânia', 15, 12, extra={
