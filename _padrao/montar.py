@@ -143,6 +143,10 @@ UNIDADES = {
   '1407A': dict(predio='FR Bueno Municipal', arq='guia-fr-bueno-1407A.html', base_ref=None, tema='agua',
      ui=ui_unidade('Studio 1407A', 'FR Bueno Municipal · Setor Bueno, Goiânia', 15, 12, vaga_sub=FACIAL,
         extra={'pt':{'vagaVal':'131'},'en':{'vagaVal':'131'},'es':{'vagaVal':'131'}})),
+  # 401A (Stay Hub, sublocação, 04/12/2026): gerado do guia PUBLICADO do 1407A (fotos, dados e textos trocados por script); nunca remontar.
+  '401A': dict(predio='FR Bueno Municipal', arq='guia-fr-bueno-401A.html', base_ref=None, tema='agua',
+     ui=ui_unidade('Studio 401A', 'FR Bueno Municipal · Setor Bueno, Goiânia', 15, 12, vaga_sub=FACIAL,
+        extra={'pt':{'vagaVal':'327'},'en':{'vagaVal':'327'},'es':{'vagaVal':'327'}})),
   '1701': dict(predio='QS Marista', maps='https://maps.app.goo.gl/cJUTfjhT6uFq1ADb7', arq='guia-marista-1701.html', base_ref='978a1cb', tema='travertino',
      troca_dados=QS_VISITAS, ui=ui_unidade('Suíte 1701', 'QS Marista · Setor Marista, Goiânia', 15, 12, extra=COPA)),
   '402': dict(predio='QS Marista', maps='https://maps.app.goo.gl/cJUTfjhT6uFq1ADb7', arq='guia-marista-402.html', base_ref='978a1cb', tema='travertino',
