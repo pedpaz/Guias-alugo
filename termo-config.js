@@ -396,6 +396,15 @@ window.UNIDADES = {
     acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.dna,
     guia: "guia-dna-706B.html" },
 
+  "DS-1606B": { predio: "DNA SmartStyle", unidade: "Flat 1606 · Torre B", bairro: "Setor Bueno",
+    endereco: "R. T-37, 2300, Setor Bueno, Goiânia/GO", capacidade: 3,
+    camas: { pt: ", sendo 2 na cama de casal e 1 no sofá da sala",
+             en: ": 2 in the double bed and 1 on the living-room sofa",
+             es: ", siendo 2 en la cama de matrimonio y 1 en el sofá de la sala" },
+    checkin: "15h", checkout: "12h",
+    acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.dna,
+    guia: "guia-dna-1606B.html" },
+
   /* ---- The Expression (cadastro no sistema do condomínio + garagem por reconhecimento facial) ---- */
   "EXP-1906": { predio: "The Expression", unidade: "Flat 1906", bairro: "Setor Bueno",
     endereco: "Rua T-51, 921, Setor Bueno, Goiânia/GO", capacidade: 2,
