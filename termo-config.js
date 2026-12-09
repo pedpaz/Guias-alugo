@@ -283,7 +283,7 @@ window.UNIDADES = {
   "CP-209":  Object.assign(crystal("Suíte 209", "fechadura"),  { capacidade: 3 }),
   "CP-2413": crystal("Flat 2413", "cartao"),
   "CP-1313": crystal("Flat 1313", "fechadura"),
-  "CP-1113": crystal("Flat 1113", "cartao"),
+  "CP-1113": crystal("Flat 1113", "fechadura"),
 
   /* ---- Sidney Metropolitan ---- */
   "SM-1202O": { predio: "Metropolitan Sidney", unidade: "Studio 1202O", bairro: "Jardim Goiás",

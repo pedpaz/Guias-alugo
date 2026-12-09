@@ -486,7 +486,7 @@ var UNIDADE = "CP-1113";
 var EP_OUT    = "https://loftcare-os.vercel.app/api/public/checkout";
 var WHATS     = "5562982545453";
 var TERMO_URL = "https://pedpaz.github.io/Guias-alugo/termo.html?u=CP-1113";
-var SENHA = "";
+var SENHA = "12345*";
 var WIFI_REDE = "Ap-1113";
 var WIFI_SENHA = "flat1113";
 var MARCA_PREDIO = "";
@@ -1018,10 +1018,10 @@ var TXT = {
   "secaoMenu": "O que você precisa saber",
   "apeSub": "Crystal Place · Setor Pedro Ludovico, Goiânia",
   "cSenha": "Senha da porta",
-  "cSenhaSub": "fechadura digital · a tecla ✓ ou ✱ no final confirma",
+  "cSenhaSub": "fechadura digital · a tecla ✱ no final confirma",
   "cAcesso": "Seu acesso",
-  "cAcessoVal": "Cartão na recepção",
-  "cAcessoSub": "retire na recepção 24h",
+  "cAcessoVal": "Fechadura digital",
+  "cAcessoSub": "a senha chega junto com este guia",
   "cAcessoTap": "toque para ver o passo a passo",
   "cWifi": "Senha do Wi-Fi",
   "cWifiRede": "rede:",
@@ -1115,7 +1115,7 @@ var TXT = {
      "h": "Documento com foto",
      "p": [
       "Apresente um <b>documento com foto</b>. A recepção confere o seu nome na lista que vem do check-in online.",
-      "É ali mesmo que você recebe o seu cartão magnético."
+      "O acesso ao apartamento é por senha — você sobe direto, sem nada para retirar."
      ]
     },
     {
@@ -1136,20 +1136,28 @@ var TXT = {
   },
   "tela_porta": {
    "titulo": "Entrar no apartamento",
-   "sub": "11º andar · cartão magnético",
+   "sub": "11º andar · senha da porta",
    "lead": "Do lobby, suba pelo elevador até o 11º andar. O apartamento é o 1113.",
    "blocos": [
     {
      "dest": true,
-     "h": "Cartão magnético na recepção",
+     "h": "A senha da porta",
      "p": [
-      "O acesso é feito com cartão magnético, confeccionado na recepção (24h), depois do check-in online. Identifique-se como hóspede da unidade <b>1113</b>."
+      "A porta tem fechadura digital."
+     ],
+     "chave": "12345*"
+    },
+    {
+     "h": "A tecla de confirmar faz parte",
+     "p": [
+      "Toque no teclado para acendê-lo, digite <b>12345</b> e finalize com a tecla <b>✱</b> — é ele que confirma.",
+      "Se errar, espere alguns segundos e comece de novo, do zero."
      ]
     },
     {
-     "h": "Cuide bem dele",
+     "h": "Ao sair",
      "p": [
-      "O cartão fica com você durante toda a estadia e é devolvido na recepção no check-out. Em caso de perda, há custo de reposição."
+      "A porta trava ao ser fechada. Confira se ficou bem fechada sempre que sair."
      ]
     }
    ]
@@ -1398,9 +1406,9 @@ var TXT = {
     },
     {
      "dest": true,
-     "h": "Devolva o cartão na recepção",
+     "h": "Nada a devolver",
      "p": [
-      "A estadia só se encerra com o cartão de volta na recepção."
+      "O acesso é por senha: não há chave nem cartão para entregar na recepção. Só confira se a porta ficou bem fechada."
      ]
     },
     {
@@ -1459,10 +1467,10 @@ var TXT = {
    "blocos": [],
    "ac": [
     {
-     "q": "O cartão não abre a porta",
+     "q": "A porta não abre",
      "r": [
-      "Desça à recepção (24h): a equipe confere e resolve na hora.",
-      "Se não resolver, chame a gente no WhatsApp."
+      "Toque no teclado para acendê-lo, digite <b>12345</b> e finalize com a tecla <b>✱</b>.",
+      "Se o teclado não acender, a pilha pode estar fraca. Chame a gente — resolvemos na hora. Não force a porta."
      ]
     },
     {
@@ -1502,10 +1510,10 @@ var TXT = {
   "secaoMenu": "What you need to know",
   "apeSub": "Crystal Place · Setor Pedro Ludovico, Goiânia",
   "cSenha": "Door code",
-  "cSenhaSub": "digital lock · the ✓ or ✱ key at the end confirms",
+  "cSenhaSub": "digital lock · the ✱ key at the end confirms",
   "cAcesso": "Your access",
-  "cAcessoVal": "Key card at reception",
-  "cAcessoSub": "collect it at the 24h front desk",
+  "cAcessoVal": "Digital lock",
+  "cAcessoSub": "the code comes with this guide",
   "cAcessoTap": "tap for the steps",
   "cWifi": "Wi-Fi password",
   "cWifiRede": "network:",
@@ -1599,7 +1607,7 @@ var TXT = {
      "h": "Photo ID",
      "p": [
       "Show a <b>photo ID</b>. The front desk checks your name against the list from the online check-in.",
-      "That is where you get your key card."
+      "The flat opens with a code — you go straight up, with nothing to pick up."
      ]
     },
     {
@@ -1620,20 +1628,28 @@ var TXT = {
   },
   "tela_porta": {
    "titulo": "Getting into the flat",
-   "sub": "11th floor · key card",
+   "sub": "11th floor · door code",
    "lead": "From the lobby, take the lift to the 11th floor. The flat is number 1113.",
    "blocos": [
     {
      "dest": true,
-     "h": "Key card at the front desk",
+     "h": "The door code",
      "p": [
-      "Access is by key card, issued at the front desk (24h) after the online check-in. Say you are a guest of unit <b>1113</b>."
+      "The door has a digital lock."
+     ],
+     "chave": "12345*"
+    },
+    {
+     "h": "The confirm key is part of it",
+     "p": [
+      "Touch the keypad to wake it, type <b>12345</b> and finish with the <b>✱ key</b> — that is what confirms it.",
+      "If you get it wrong, wait a few seconds and start again from the beginning."
      ]
     },
     {
-     "h": "Keep it safe",
+     "h": "When you go out",
      "p": [
-      "The key card stays with you for the whole stay and goes back to the front desk at check-out. If it is lost, there is a replacement cost."
+      "The door locks when closed. Make sure it is properly shut every time you leave."
      ]
     }
    ]
@@ -1882,9 +1898,9 @@ var TXT = {
     },
     {
      "dest": true,
-     "h": "Return the key card at the front desk",
+     "h": "Nothing to return",
      "p": [
-      "Your stay only ends once the key card is back at the front desk."
+      "Access is by code: there is no key or card to hand in. Just make sure the door is properly shut."
      ]
     },
     {
@@ -1943,10 +1959,10 @@ var TXT = {
    "blocos": [],
    "ac": [
     {
-     "q": "The key card does not open the door",
+     "q": "The door will not open",
      "r": [
-      "Go down to the front desk (24h): the team will check it and sort it out.",
-      "If that does not solve it, message us on WhatsApp."
+      "Touch the keypad to wake it, type <b>12345</b> and finish with the <b>✱ key</b>.",
+      "If the keypad does not light up, the battery may be low. Message us — we will fix it right away. Do not force the door."
      ]
     },
     {
@@ -1986,10 +2002,10 @@ var TXT = {
   "secaoMenu": "Lo que necesitas saber",
   "apeSub": "Crystal Place · Setor Pedro Ludovico, Goiânia",
   "cSenha": "Clave de la puerta",
-  "cSenhaSub": "cerradura digital · la tecla ✓ o ✱ al final confirma",
+  "cSenhaSub": "cerradura digital · la tecla ✱ al final confirma",
   "cAcesso": "Tu acceso",
-  "cAcessoVal": "Tarjeta en recepción",
-  "cAcessoSub": "retírala en la recepción 24 h",
+  "cAcessoVal": "Cerradura digital",
+  "cAcessoSub": "la clave llega junto con esta guía",
   "cAcessoTap": "toca para ver el paso a paso",
   "cWifi": "Clave del Wi-Fi",
   "cWifiRede": "red:",
@@ -2083,7 +2099,7 @@ var TXT = {
      "h": "Documento con foto",
      "p": [
       "Presenta un <b>documento con foto</b>. La recepción confirma tu nombre en la lista que viene del check-in online.",
-      "Ahí mismo recibes tu tarjeta magnética."
+      "El departamento se abre con clave: subes directo, sin nada que retirar."
      ]
     },
     {
@@ -2104,20 +2120,28 @@ var TXT = {
   },
   "tela_porta": {
    "titulo": "Entrar al departamento",
-   "sub": "piso 11 · tarjeta magnética",
-   "lead": "Desde el lobby, sube en ascensor al piso 11. El departamento es el 1113.",
+   "sub": "piso 13 · clave de la puerta",
+   "lead": "Desde el lobby, sube en ascensor al piso 13. El departamento es el 1113.",
    "blocos": [
     {
      "dest": true,
-     "h": "Tarjeta magnética en la recepción",
+     "h": "La clave de la puerta",
      "p": [
-      "El acceso es con tarjeta magnética, hecha en la recepción (24 h), después del check-in online. Identifícate como huésped de la unidad <b>1113</b>."
+      "La puerta tiene cerradura digital."
+     ],
+     "chave": "12345*"
+    },
+    {
+     "h": "La tecla de confirmar es parte de la clave",
+     "p": [
+      "Toca el teclado para encenderlo, marca <b>12345</b> y termina con la tecla <b>✱</b>: es lo que confirma.",
+      "Si te equivocas, espera unos segundos y empieza de nuevo desde cero."
      ]
     },
     {
-     "h": "Cuídala bien",
+     "h": "Al salir",
      "p": [
-      "La tarjeta magnética queda contigo toda la estadía y se devuelve en la recepción en el check-out. En caso de pérdida, hay costo de reposición."
+      "La puerta se traba al cerrarse. Verifica que quedó bien cerrada cada vez que salgas."
      ]
     }
    ]
@@ -2366,9 +2390,9 @@ var TXT = {
     },
     {
      "dest": true,
-     "h": "Devuelve la tarjeta en la recepción",
+     "h": "Nada que devolver",
      "p": [
-      "La estadía solo termina con la tarjeta de vuelta en la recepción."
+      "El acceso es con clave: no hay llave ni tarjeta que entregar. Solo verifica que la puerta quedó bien cerrada."
      ]
     },
     {
@@ -2427,10 +2451,10 @@ var TXT = {
    "blocos": [],
    "ac": [
     {
-     "q": "La tarjeta no abre la puerta",
+     "q": "La puerta no abre",
      "r": [
-      "Baja a la recepción (24 h): el equipo lo revisa y lo resuelve enseguida.",
-      "Si no se resuelve, escríbenos por WhatsApp."
+      "Toca el teclado para encenderlo, marca <b>12345</b> y termina con la tecla <b>✱</b>.",
+      "Si el teclado no se enciende, la pila puede estar baja. Escríbenos: lo resolvemos enseguida. No fuerces la puerta."
      ]
     },
     {
