@@ -22,7 +22,7 @@ UN = {
  '2413': dict(tipo='flat', andar=24, acesso='cartao', rede='Ap-2413', senha_wifi='flat2413', cap=4, help=False,
               camas=X('1 cama de casal + 2 camas de solteiro', '1 double bed + 2 single beds', '1 cama doble + 2 camas individuales'),
               fotos={'hero': 'f2413-hero', 'sala': 'f2413-a1', 'quarto': 'f2413-a2', 'cozinha': 'f2413-coz'}),
- '1313': dict(tipo='flat', andar=13, acesso='senha', senha='1234*', rede='apto 1313', senha_wifi='39241200', cap=4, help=False,  # fechadura com senha e Wi-Fi novo (cadastro do sistema, 04/12/2026)
+ '1313': dict(tipo='flat', andar=13, acesso='senha', senha='1234*', rede='apto 1313', senha_wifi='flat 1313', cap=4, help=False,  # fechadura com senha e Wi-Fi novo (cadastro do sistema, 04/12/2026; senha do Wi-Fi trocada em 09/12/2026)
               camas=X('1 cama de casal + 2 camas de solteiro', '1 double bed + 2 single beds', '1 cama doble + 2 camas individuales'),
               fotos={'hero': 'f2413-hero', 'sala': 'f2413-a1', 'quarto': 'f2413-a2', 'cozinha': 'f2413-coz'}),
  '911':  dict(tipo='suite', andar=9, acesso='senha', senha='121345*', rede='Flat0911', senha_wifi='flat0911', cap=3, help=False,
