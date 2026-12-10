@@ -13,6 +13,8 @@ LS = ['pt', 'en', 'es']
 MAPS = 'https://maps.google.com/?cid=1307861366333774887'
 
 def X(pt, en, es): return {'pt': pt, 'en': en, 'es': es}
+# Tecla de confirmar: senha terminando em "✓" = tecla V (CP-209, Pedro 10/12/2026); senão o texto antigo, "✓ ou ✱".
+def TK(U): return X('V (✓)', 'V (✓)', 'V (✓)') if str(U.get('senha', '')).endswith('✓') else X('✓ ou ✱', '✓ or ✱', '✓ o ✱')
 
 # ---------------------------------------------------------------- unidades
 UN = {
@@ -28,7 +30,7 @@ UN = {
  '911':  dict(tipo='suite', andar=9, acesso='senha', senha='121345*', rede='Flat0911', senha_wifi='flat0911', cap=3, help=False,
               camas=X('1 cama queen + 1 sofá-cama', '1 queen bed + 1 sofa bed', '1 cama queen + 1 sofá cama'),
               fotos={'hero': 's911-hero', 'quarto': 's911-a1', 'sala': 's911-a2', 'banheiro': 's911-ban', 'cozinha': 's911-coz'}),
- '209':  dict(tipo='suite', andar=2, acesso='senha', senha='2209*', rede='AP-209', senha_wifi='flat0209', cap=3, help=True,
+ '209':  dict(tipo='suite', andar=2, acesso='senha', senha='2209✓', rede='AP-209', senha_wifi='flat0209', cap=3, help=True,
               camas=X('1 cama queen + 1 sofá-cama', '1 queen bed + 1 sofa bed', '1 cama queen + 1 sofá cama'),
               fotos={'hero': 's209-hero', 'sala': 's209-a1', 'sofa': 's209-a2', 'banheiro': 's209-ban', 'cozinha': 's209-coz', 'alavie': 's209-alavie'}),
 }
@@ -127,7 +129,7 @@ def conteudo(n, U, L):
 
     # ---------- porta
     if U['acesso'] == 'senha':
-        s = U['senha']; dig = s.rstrip('*')
+        s = U['senha']; dig = s.rstrip('*✓')
         dica911 = n == '911'
         T['porta'] = dict(titulo=(x('Entrar na suíte', 'Getting into the suite', 'Entrar a la suite') if sui else x('Entrar no apartamento', 'Getting into the flat', 'Entrar al departamento')),
           sub=x(f'{andar} · senha da porta', f'{andar} · door code', f'{andar} · clave de la puerta'),
@@ -140,9 +142,9 @@ def conteudo(n, U, L):
           blocos=[dict(dest=True, h=x('A senha da porta', 'The door code', 'La clave de la puerta'),
                        p=[x('A porta tem fechadura digital.', 'The door has a digital lock.', 'La puerta tiene cerradura digital.')], chave=s),
                   dict(h=x('A tecla de confirmar faz parte', 'The confirm key is part of it', 'La tecla de confirmar es parte de la clave'),
-                       p=[x(f'Toque no teclado para acendê-lo, digite <b>{dig}</b> e finalize com a tecla <b>✓ ou ✱</b> — é ele que confirma.',
-                            f'Touch the keypad to wake it, type <b>{dig}</b> and finish with the <b>✓ or ✱ key</b> — that is what confirms it.',
-                            f'Toca el teclado para encenderlo, marca <b>{dig}</b> y termina con la tecla <b>✓ o ✱</b>: es lo que confirma.'),
+                       p=[x(f'Toque no teclado para acendê-lo, digite <b>{dig}</b> e finalize com a tecla <b>{TK(U)["pt"]}</b> — é ele que confirma.',
+                            f'Touch the keypad to wake it, type <b>{dig}</b> and finish with the <b>{TK(U)["en"]} key</b> — that is what confirms it.',
+                            f'Toca el teclado para encenderlo, marca <b>{dig}</b> y termina con la tecla <b>{TK(U)["es"]}</b>: es lo que confirma.'),
                           x('Se errar, espere alguns segundos e comece de novo, do zero.', 'If you get it wrong, wait a few seconds and start again from the beginning.',
                             'Si te equivocas, espera unos segundos y empieza de nuevo desde cero.')])] +
                  ([dict(dest=True, pill=x('atenção', 'heads-up', 'atención'), h=x('Puxe a porta enquanto digita', 'Pull the door while you type', 'Tira de la puerta mientras marcas'),
@@ -396,9 +398,9 @@ def conteudo(n, U, L):
     # ---------- deu problema
     ac = []
     if U['acesso'] == 'senha':
-        s = U['senha']; dig = s.rstrip('*')
-        r = [x(f'Toque no teclado para acendê-lo, digite <b>{dig}</b> e finalize com a tecla <b>✓ ou ✱</b>.', f'Touch the keypad to wake it, type <b>{dig}</b> and finish with the <b>✓ or ✱ key</b>.',
-               f'Toca el teclado para encenderlo, marca <b>{dig}</b> y termina con la tecla <b>✓ o ✱</b>.')]
+        s = U['senha']; dig = s.rstrip('*✓')
+        r = [x(f'Toque no teclado para acendê-lo, digite <b>{dig}</b> e finalize com a tecla <b>{TK(U)["pt"]}</b>.', f'Touch the keypad to wake it, type <b>{dig}</b> and finish with the <b>{TK(U)["en"]} key</b>.',
+               f'Toca el teclado para encenderlo, marca <b>{dig}</b> y termina con la tecla <b>{TK(U)["es"]}</b>.')]
         if n == '911':
             r.append(x('<b>Puxe a porta para o seu lado enquanto digita</b> — sem puxar, o trinco não gira por causa do peso da porta.',
                        '<b>Pull the door towards you while you type</b> — without pulling, the bolt cannot turn because of the weight of the door.',
@@ -451,7 +453,7 @@ def gerais(n, U, nome, L):
       secaoMenu=x('O que você precisa saber', 'What you need to know', 'Lo que necesitas saber'),
       apeSub=x('Crystal Place · Setor Pedro Ludovico, Goiânia', 'Crystal Place · Setor Pedro Ludovico, Goiânia', 'Crystal Place · Setor Pedro Ludovico, Goiânia'),
       cSenha=x('Senha da porta', 'Door code', 'Clave de la puerta'),
-      cSenhaSub=x('fechadura digital · a tecla ✓ ou ✱ no final confirma', 'digital lock · the ✓ or ✱ key at the end confirms', 'cerradura digital · la tecla ✓ o ✱ al final confirma'),
+      cSenhaSub=x(f"fechadura digital · a tecla {TK(U)['pt']} no final confirma", f"digital lock · the {TK(U)['en']} key at the end confirms", f"cerradura digital · la tecla {TK(U)['es']} al final confirma"),
       cAcesso=x('Seu acesso', 'Your access', 'Tu acceso'),
       cAcessoVal={'senha': x('Fechadura digital', 'Digital lock', 'Cerradura digital'), 'cartao': x('Cartão na recepção', 'Key card at reception', 'Tarjeta en recepción'),
                   'chave': x('Chave na recepção', 'Key at reception', 'Llave en recepción')}[U['acesso']],
