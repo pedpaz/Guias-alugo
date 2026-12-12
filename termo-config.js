@@ -195,9 +195,9 @@ var AREAS = {
     en: "Use of the common areas follows the resort's internal rules, including quiet hours and the pools. The barbecue is allowed at an extra cost and on prior request. Fishing is allowed within the resort, equipment not included. After check-out, staying in the apartment or in the common areas and pools is not permitted.",
     es: "El uso de las áreas comunes sigue el reglamento interno del condominio, incluidos el silencio y las piscinas. La parrilla se permite con costo adicional y consulta previa. La pesca está permitida en las áreas del condominio, sin el equipo. Tras el check-out no se permite la permanencia en el inmueble ni en las áreas comunes y piscinas." },
   dna: {
-    pt: "O uso das áreas comuns segue o regimento do condomínio. Piscina e espaço gourmet ficam liberados, de sexta a domingo, apenas para estadias de 2 noites ou mais; o salão de festas não está disponível para hospedagem por temporada.",
-    en: "Use of the common areas follows the building's rules. The pool and gourmet area are available, Friday to Sunday, only for stays of 2 nights or more; the party room is not available for short stays.",
-    es: "El uso de las áreas comunes sigue el reglamento del condominio. La piscina y el espacio gourmet quedan liberados, de viernes a domingo, solo para estadías de 2 noches o más; el salón de fiestas no está disponible para hospedaje temporario." },
+    pt: "O uso das áreas comuns segue o regimento do condomínio. Todo o complexo de lazer do último andar — piscina, terraço, academia, salão de jogos e espaço gourmet — fica liberado, de sexta a domingo, apenas para estadias de 2 noites ou mais; o salão de festas não está disponível para hospedagem por temporada.",
+    en: "Use of the common areas follows the building's rules. The entire leisure complex on the top floor — pool, terrace, gym, games room and gourmet area — is available, Friday to Sunday, only for stays of 2 nights or more; the party room is not available for short stays.",
+    es: "El uso de las áreas comunes sigue el reglamento del condominio. Todo el complejo de ocio del último piso — piscina, terraza, gimnasio, salón de juegos y espacio gourmet — queda liberado, de viernes a domingo, solo para estadías de 2 noches o más; el salón de fiestas no está disponible para hospedaje temporario." },
   marista: {
     pt: "O uso das áreas comuns — piscina da cobertura, academia, sauna, salas de reunião e espaço gourmet — segue o regimento interno do condomínio. Horários, necessidade de reserva e eventual custo são confirmados na recepção.",
     en: "Use of the common areas — rooftop pool, gym, sauna, meeting rooms and gourmet space — follows the building's internal rules. Opening hours, booking requirements and any cost are confirmed at the front desk.",
@@ -282,8 +282,8 @@ window.UNIDADES = {
   "CP-911":  Object.assign(crystal("Suíte 911", "fechadura"),  { capacidade: 3 }),
   "CP-209":  Object.assign(crystal("Suíte 209", "fechadura"),  { capacidade: 3 }),
   "CP-2413": crystal("Flat 2413", "cartao"),
-  "CP-1313": crystal("Flat 1313", "chave"),
-  "CP-1113": crystal("Flat 1113", "cartao"),
+  "CP-1313": crystal("Flat 1313", "fechadura"),
+  "CP-1113": crystal("Flat 1113", "fechadura"),
 
   /* ---- Sidney Metropolitan ---- */
   "SM-1202O": { predio: "Metropolitan Sidney", unidade: "Studio 1202O", bairro: "Jardim Goiás",
@@ -396,6 +396,15 @@ window.UNIDADES = {
     acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.dna,
     guia: "guia-dna-706B.html" },
 
+  "DS-1606B": { predio: "DNA SmartStyle", unidade: "Flat 1606 · Torre B", bairro: "Setor Bueno",
+    endereco: "R. T-37, 2300, Setor Bueno, Goiânia/GO", capacidade: 3,
+    camas: { pt: ", sendo 2 na cama de casal e 1 no sofá da sala",
+             en: ": 2 in the double bed and 1 on the living-room sofa",
+             es: ", siendo 2 en la cama de matrimonio y 1 en el sofá de la sala" },
+    checkin: "15h", checkout: "12h",
+    acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.dna,
+    guia: "guia-dna-1606B.html" },
+
   /* ---- The Expression (cadastro no sistema do condomínio + garagem por reconhecimento facial) ---- */
   "EXP-1906": { predio: "The Expression", unidade: "Flat 1906", bairro: "Setor Bueno",
     endereco: "Rua T-51, 921, Setor Bueno, Goiânia/GO", capacidade: 2,
@@ -427,6 +436,36 @@ window.UNIDADES = {
       en: "Use of the common areas (gym, coworking, lounge and laundry room) follows the building's internal rules, including opening hours and the smoking ban. The spa and gourmet area are not included in the stay.",
       es: "El uso de las áreas comunes (gimnasio, coworking, lounge y lavandería) sigue el reglamento interno del condominio, incluidos los horarios y la prohibición de fumar. El spa y el espacio gourmet no forman parte de la estadía." },
     guia: "guia-brookfield-2209.html" },
+  "EXP-2315": { predio: "The Expression", unidade: "Duplex 2315", bairro: "Setor Bueno",
+    endereco: "Rua T-51, 921, Setor Bueno, Goiânia/GO", capacidade: 4,
+    camas: { pt: ", na cama de casal da suíte e no sofá-cama da sala",
+             en: ", in the double bed in the suite and on the living-room sofa bed",
+             es: ", en la cama de matrimonio de la suite y en el sofá cama de la sala" },
+    checkin: "14h", checkout: "11h",
+    acesso: {
+      pt: "A entrada no prédio depende do cadastro de cada hóspede no sistema do condomínio, feito pela aluGO a partir desta lista; sem o cadastro, a portaria não autoriza a entrada. A garagem abre por <b>reconhecimento facial</b>. O acesso ao apartamento é por <b>fechadura digital</b> com senha, enviada após a confirmação do cadastro, que não deve ser repassada a terceiros.",
+      en: "Entry to the building depends on each guest being registered in the condominium system, which aluGO does from this list; without it, the front desk will not allow entry. The garage opens by <b>facial recognition</b>. Access to the apartment is by <b>digital lock</b> with a code, sent once your registration is confirmed, which must not be shared.",
+      es: "La entrada al edificio depende del registro de cada huésped en el sistema del condominio, que hace aluGO a partir de esta lista; sin el registro, la portería no autoriza la entrada. El garaje se abre por <b>reconocimiento facial</b>. El acceso al apartamento es por <b>cerradura digital</b> con clave, enviada tras confirmar el registro, que no debe compartirse." },
+    acesso2: ACESSO.fechadura2,
+    areas_comuns: {
+      pt: "O uso das áreas comuns (piscina e spa aquecidos, academia, sauna, área de convivência e minimercado) segue o regimento interno do condomínio, inclusive quanto a horários e à proibição de fumar. As áreas aquecidas funcionam até as 22h.",
+      en: "Use of the common areas (heated pool and spa, gym, sauna, lounge and mini market) follows the building's internal rules, including opening hours and the smoking ban. The heated areas are open until 10 pm.",
+      es: "El uso de las áreas comunes (piscina y spa climatizados, gimnasio, sauna, área de convivencia y minimercado) sigue el reglamento interno del condominio, incluidos los horarios y la prohibición de fumar. Las áreas climatizadas funcionan hasta las 22h." } },
+
+  "EXP-310": { predio: "The Expression", unidade: "Flat 310", bairro: "Setor Bueno",
+    endereco: "Rua T-51, 921, Setor Bueno, Goiânia/GO", capacidade: 2,
+    camas: { pt: ", na cama de casal", en: ", in the double bed", es: ", en la cama de matrimonio" },
+    checkin: "14h", checkout: "11h",
+    acesso: {
+      pt: "A entrada no prédio depende do cadastro de cada hóspede no sistema do condomínio, feito pela aluGO a partir desta lista; sem o cadastro, a portaria não autoriza a entrada. A garagem abre por <b>reconhecimento facial</b>. O acesso ao apartamento é por <b>fechadura digital</b> com senha, enviada após a confirmação do cadastro, que não deve ser repassada a terceiros.",
+      en: "Entry to the building depends on each guest being registered in the condominium system, which aluGO does from this list; without it, the front desk will not allow entry. The garage opens by <b>facial recognition</b>. Access to the apartment is by <b>digital lock</b> with a code, sent once your registration is confirmed, which must not be shared.",
+      es: "La entrada al edificio depende del registro de cada huésped en el sistema del condominio, que hace aluGO a partir de esta lista; sin el registro, la portería no autoriza la entrada. El garaje se abre por <b>reconocimiento facial</b>. El acceso al apartamento es por <b>cerradura digital</b> con clave, enviada tras confirmar el registro, que no debe compartirse." },
+    acesso2: ACESSO.fechadura2,
+    areas_comuns: {
+      pt: "O uso das áreas comuns (piscina e spa aquecidos, academia, sauna, home theater, sala de jogos, brinquedoteca, área de convivência e minimercado) segue o regimento interno do condomínio, inclusive quanto a horários e à proibição de fumar. As áreas aquecidas funcionam até as 22h.",
+      en: "Use of the common areas (heated pool and spa, gym, sauna, home theater, game room, kids' room, lounge and mini market) follows the building's internal rules, including opening hours and the smoking ban. The heated areas are open until 10 pm.",
+      es: "El uso de las áreas comunes (piscina y spa climatizados, gimnasio, sauna, home theater, sala de juegos, sala infantil, área de convivencia y minimercado) sigue el reglamento interno del condominio, incluidos los horarios y la prohibición de fumar. Las áreas climatizadas funcionan hasta las 22h." },
+    guia: "guia-expression-310.html" },
 
   /* ---- Tai Residencial ---- */
   "TR-803S": { predio: "Tai Residencial", unidade: "Flat 803S", bairro: "Setor Bueno",
@@ -495,3 +534,35 @@ window.UNIDADES["FB-2007A"] = { predio: "FR Bueno", unidade: "Apto 2007A", bairr
   checkin: "15h", checkout: "12h",
   acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
   guia: "guia-fr-bueno-2007A.html" };
+
+/* FR Bueno 1407A (Sofia, 30/11/2026): studio com garden privativo, cama queen + sofá-cama de casal. */
+window.UNIDADES["FB-1407A"] = { predio: "FR Bueno", unidade: "Apto 1407A", bairro: "Setor Bueno",
+  endereco: "Av. T-9, nº 728, Setor Bueno, Goiânia/GO", capacidade: 4,
+  camas: { pt: ", em 1 cama queen e 1 sofá-cama de casal", en: ", in 1 queen bed and 1 double sofa bed", es: ", en 1 cama queen y 1 sofá cama de matrimonio" },
+  checkin: "15h", checkout: "12h",
+  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
+  guia: "guia-fr-bueno-1407A.html" };
+
+/* FR Bueno 401A (sublocação da Stay Hub, 04/12/2026): ex-apartamento modelo, quarto com porta, cama de casal. Capacidade 3 a confirmar. */
+window.UNIDADES["FB-401A"] = { predio: "FR Bueno", unidade: "Apto 401A", bairro: "Setor Bueno",
+  endereco: "Av. T-9, nº 728, Setor Bueno, Goiânia/GO", capacidade: 3,
+  camas: { pt: ", em 1 cama de casal no quarto e o sofá da sala", en: ", in 1 double bed in the bedroom and the living-room sofa", es: ", en 1 cama de matrimonio en el dormitorio y el sofá de la sala" },
+  checkin: "15h", checkout: "12h",
+  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
+  guia: "guia-fr-bueno-401A.html" };
+
+/* FR Bueno 2003A (Gilles, 29/11/2026): 2 suítes queen + sala de TV com sofá-cama de casal. */
+window.UNIDADES["FB-2003A"] = { predio: "FR Bueno", unidade: "Apto 2003A", bairro: "Setor Bueno",
+  endereco: "Av. T-9, nº 728, Setor Bueno, Goiânia/GO", capacidade: 6,
+  camas: { pt: ", em 2 suítes com cama queen e 1 sofá-cama de casal na sala de TV", en: ", in 2 en-suites with a queen bed each and 1 double sofa bed in the TV room", es: ", en 2 suites con cama queen cada una y 1 sofá cama de matrimonio en la sala de TV" },
+  checkin: "15h", checkout: "12h",
+  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
+  guia: "guia-fr-bueno-2003A.html" };
+
+/* FR Bueno 2003B (Gilles, 29/11/2026): 2 suítes queen, com lavanderia (máquina de lavar + secadora). */
+window.UNIDADES["FB-2003B"] = { predio: "FR Bueno", unidade: "Apto 2003B", bairro: "Setor Bueno",
+  endereco: "Av. T-9, nº 728, Setor Bueno, Goiânia/GO", capacidade: 4,
+  camas: { pt: ", em 2 suítes com cama queen", en: ", in 2 en-suites with a queen bed each", es: ", en 2 suites con cama queen cada una" },
+  checkin: "15h", checkout: "12h",
+  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
+  guia: "guia-fr-bueno-2003B.html" };
