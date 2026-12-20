@@ -561,8 +561,8 @@ window.UNIDADES["FB-2003A"] = { predio: "FR Bueno", unidade: "Apto 2003A", bairr
 
 /* FR Bueno 702A (João Paulo, 18/12/2026, veio da Stay Hub): 2 quartos com cama de casal + sofá comum na sala para 1. */
 window.UNIDADES["FB-702A"] = { predio: "FR Bueno", unidade: "Apto 702A", bairro: "Setor Bueno",
-  endereco: "Av. T-9, nº 728, Setor Bueno, Goiânia/GO", capacidade: 4,
-  camas: { pt: ", em uma suíte com cama king e um segundo quarto com duas camas de solteiro", en: ", in a suite with a king bed and a second bedroom with two single beds", es: ", en una suite con cama king y una segunda habitación con dos camas individuales" },
+  endereco: "Av. T-9, nº 728, Setor Bueno, Goiânia/GO", capacidade: 5,
+  camas: { pt: ", em uma suíte com cama king e um segundo quarto com beliche e cama de solteiro", en: ", in a suite with a king bed and a second bedroom with a bunk bed and a single bed", es: ", en una suite con cama king y una segunda habitación con litera y cama individual" },
   checkin: "15h", checkout: "12h",
   acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
   guia: "guia-fr-bueno-702A.html" };
