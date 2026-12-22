@@ -369,7 +369,7 @@ window.UNIDADES = {
     camas: { pt: ", sendo 2 na cama queen da suíte e 2 no segundo quarto (cama de casal menor e bicama)",
              en: ": 2 in the queen bed in the suite and 2 in the second bedroom (smaller double and trundle bed)",
              es: ", siendo 2 en la cama queen de la suite y 2 en el segundo dormitorio (cama de matrimonio pequeña y cama nido)" },
-    checkin: "15h", checkout: "12h", silencio: "22h e 8h",
+    checkin: "14h", checkout: "11h", silencio: "22h e 8h",
     acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.dna,
     guia: "guia-dna-1801B.html" },
   "DS-1008B": { predio: "DNA SmartStyle", unidade: "Apto 1008B", bairro: "Setor Bueno",
