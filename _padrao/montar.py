@@ -172,6 +172,8 @@ UNIDADES = {
      mapa={'entrar': ['ape'], 'ape': ['duplex', 'cozinha']},
      ui=ui_unidade({'pt':'Duplex 2003','en':'Duplex 2003','es':'Dúplex 2003'}, {'pt':'Torre B · DNA SmartStyle · Setor Bueno, Goiânia','en':'Tower B · DNA SmartStyle · Setor Bueno, Goiânia','es':'Torre B · DNA SmartStyle · Setor Bueno, Goiânia'}, 15, 12,
         vaga_sub={'pt':'2º pavimento da garagem','en':'Garage level 2','es':'2º nivel del garaje'})),
+  # 1801B (21/12/2026): gerado a partir do guia PUBLICADO do 2003B (w1801/build.py), com fotos, textos e terraço do 1801B.
+  # Não remontar pelo montar.py: corrigir direto em guia-dna-1801B.html. Senha, Wi-Fi e vaga ainda vazios (aguardando a proprietária).
   '1008B': dict(predio='DNA SmartStyle', maps='https://maps.app.goo.gl/j8CLV2GZbMLrWVQUA', arq='guia-dna-1008B.html', base_ref='ab7adad', tema='ripado', hero='sala',
      ui=ui_unidade({'pt':'Apartamento 1008','en':'Apartment 1008','es':'Apartamento 1008'}, {'pt':'Torre B · DNA SmartStyle · Setor Bueno, Goiânia','en':'Tower B · DNA SmartStyle · Setor Bueno, Goiânia','es':'Torre B · DNA SmartStyle · Setor Bueno, Goiânia'}, 15, 12,
         vaga_sub={'pt':'2º pavimento da garagem','en':'Garage level 2','es':'2º nivel del garaje'})),
