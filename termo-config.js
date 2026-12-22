@@ -206,6 +206,10 @@ var AREAS = {
     pt: "O uso das áreas comuns segue o regimento interno do condomínio, inclusive quanto a horários e à proibição de fumar.",
     en: "Use of the common areas follows the building's internal rules, including opening hours and the smoking ban.",
     es: "El uso de las áreas comunes sigue el reglamento interno del condominio, incluidos los horarios y la prohibición de fumar." },
+  frbueno: {
+    pt: "O uso das áreas comuns segue o regimento interno do condomínio e os horários de cada espaço, informados no guia do apartamento (tópico <b>O condomínio</b>), que o hóspede declara conhecer. A <b>hidromassagem não está incluída</b> na diária: depende de reserva feita pela aluGO e de pagamento à parte. A <b>churrasqueira e o espaço gourmet</b> só são liberados a partir de 7 diárias, com reserva e taxa; o <b>salão de festas não está disponível</b> para estadias curtas. Entregadores não sobem: os pedidos são retirados na portaria.",
+    en: "Use of the common areas follows the building's internal rules and the opening hours of each space, listed in the apartment guide (topic <b>The building</b>), which the guest declares to know. The <b>hot tub is not included</b> in the nightly rate: it requires a booking made by aluGO and a separate payment. The <b>barbecue and gourmet space</b> are only available from 7 nights, with booking and a fee; the <b>party room is not available</b> for short stays. Couriers do not go up: orders are collected at the front desk.",
+    es: "El uso de las áreas comunes sigue el reglamento interno del condominio y los horarios de cada espacio, informados en la guía del apartamento (tema <b>El condominio</b>), que el huésped declara conocer. El <b>hidromasaje no está incluido</b> en la tarifa: depende de reserva hecha por aluGO y de pago aparte. La <b>parrilla y el espacio gourmet</b> solo se habilitan a partir de 7 noches, con reserva y tarifa; el <b>salón de fiestas no está disponible</b> para estadías cortas. Los repartidores no suben: los pedidos se retiran en la portería." },
   privilege: {
     pt: "O uso do clube, das piscinas, quadras, academia e demais áreas comuns segue o regimento interno do condomínio, inclusive quanto ao horário de silêncio e à proibição de vidro nas piscinas. As piscinas funcionam das 6h às 22h; a academia e a quadra de tênis dependem de reserva. O <b>salão de festas, a área gourmet e o bicicletário não estão disponíveis</b> para hospedagem por temporada. É proibido o uso de <b>caixa de som</b> ou som veicular nas áreas comuns. Entregadores não entram no condomínio: os pedidos são retirados na portaria. Visitantes, somados aos hóspedes, não podem exceder a capacidade da unidade. Os lagos são decorativos: não é permitido entrar, pescar ou alimentar os peixes.",
     en: "Use of the clubhouse, pools, courts, gym and other common areas follows the condominium's internal rules, including quiet hours and the ban on glass at the pools. The pools are open from 6am to 10pm; the gym and the tennis court require booking. The <b>party room, the gourmet area and the bicycle storage are not available</b> for short stays. <b>Speakers</b> and car audio are not allowed in the common areas. Delivery couriers cannot enter the condominium: orders are collected at the gatehouse. Visitors, added to the guests, may not exceed the capacity of the unit. The lakes are ornamental: entering, fishing or feeding the fish is not allowed.",
@@ -505,7 +509,7 @@ window.UNIDADES = {
   "FRB-1003A": { predio: "FR Bueno", unidade: "Apto 1003A", bairro: "Setor Bueno",
     endereco: "Edifício FR Bueno, Setor Bueno, Goiânia/GO", capacidade: 4,
     checkin: "15h", checkout: "12h",
-    acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
+    acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.frbueno,
     guia: "guia-fr-bueno-1003A.html" },
 
   /* ---- Imbassaí Privilege · Mata de São João/BA (casa com piscina; reconhecimento facial) ---- */
@@ -540,7 +544,7 @@ window.UNIDADES["FB-2007A"] = { predio: "FR Bueno", unidade: "Apto 2007A", bairr
   endereco: "Av. T-9, nº 728, Setor Bueno, Goiânia/GO", capacidade: 4,
   camas: { pt: ", em 1 cama queen e 1 sofá-cama de casal", en: ", in 1 queen bed and 1 double sofa bed", es: ", en 1 cama queen y 1 sofá cama de matrimonio" },
   checkin: "15h", checkout: "12h",
-  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
+  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.frbueno,
   guia: "guia-fr-bueno-2007A.html" };
 
 /* FR Bueno 1407A (Sofia, 30/11/2026): studio com garden privativo, cama queen + sofá-cama de casal. */
@@ -548,7 +552,7 @@ window.UNIDADES["FB-1407A"] = { predio: "FR Bueno", unidade: "Apto 1407A", bairr
   endereco: "Av. T-9, nº 728, Setor Bueno, Goiânia/GO", capacidade: 4,
   camas: { pt: ", em 1 cama queen e 1 sofá-cama de casal", en: ", in 1 queen bed and 1 double sofa bed", es: ", en 1 cama queen y 1 sofá cama de matrimonio" },
   checkin: "15h", checkout: "12h",
-  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
+  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.frbueno,
   guia: "guia-fr-bueno-1407A.html" };
 
 /* FR Bueno 401A (sublocação da Stay Hub, 04/12/2026): ex-apartamento modelo, quarto com porta, cama de casal. Capacidade 3 a confirmar. */
@@ -556,7 +560,7 @@ window.UNIDADES["FB-401A"] = { predio: "FR Bueno", unidade: "Apto 401A", bairro:
   endereco: "Av. T-9, nº 728, Setor Bueno, Goiânia/GO", capacidade: 3,
   camas: { pt: ", em 1 cama de casal no quarto e o sofá da sala", en: ", in 1 double bed in the bedroom and the living-room sofa", es: ", en 1 cama de matrimonio en el dormitorio y el sofá de la sala" },
   checkin: "15h", checkout: "12h",
-  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
+  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.frbueno,
   guia: "guia-fr-bueno-401A.html" };
 
 /* FR Bueno 2003A (Gilles, 29/11/2026): 2 suítes queen + sala de TV com sofá-cama de casal. */
@@ -564,7 +568,7 @@ window.UNIDADES["FB-2003A"] = { predio: "FR Bueno", unidade: "Apto 2003A", bairr
   endereco: "Av. T-9, nº 728, Setor Bueno, Goiânia/GO", capacidade: 6,
   camas: { pt: ", em 2 suítes com cama queen e 1 sofá-cama de casal na sala de TV", en: ", in 2 en-suites with a queen bed each and 1 double sofa bed in the TV room", es: ", en 2 suites con cama queen cada una y 1 sofá cama de matrimonio en la sala de TV" },
   checkin: "15h", checkout: "12h",
-  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
+  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.frbueno,
   guia: "guia-fr-bueno-2003A.html" };
 
 /* FR Bueno 702A (João Paulo, 18/12/2026, veio da Stay Hub): 2 quartos com cama de casal + sofá comum na sala para 1. */
@@ -572,7 +576,7 @@ window.UNIDADES["FB-702A"] = { predio: "FR Bueno", unidade: "Apto 702A", bairro:
   endereco: "Av. T-9, nº 728, Setor Bueno, Goiânia/GO", capacidade: 5,
   camas: { pt: ", em uma suíte com cama king e um segundo quarto com beliche e cama de solteiro", en: ", in a suite with a king bed and a second bedroom with a bunk bed and a single bed", es: ", en una suite con cama king y una segunda habitación con litera y cama individual" },
   checkin: "15h", checkout: "12h",
-  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
+  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.frbueno,
   guia: "guia-fr-bueno-702A.html" };
 
 /* FR Bueno 2003B (Gilles, 29/11/2026): 2 suítes queen, com lavanderia (máquina de lavar + secadora). */
@@ -580,5 +584,5 @@ window.UNIDADES["FB-2003B"] = { predio: "FR Bueno", unidade: "Apto 2003B", bairr
   endereco: "Av. T-9, nº 728, Setor Bueno, Goiânia/GO", capacidade: 4,
   camas: { pt: ", em 2 suítes com cama queen", en: ", in 2 en-suites with a queen bed each", es: ", en 2 suites con cama queen cada una" },
   checkin: "15h", checkout: "12h",
-  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
+  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.frbueno,
   guia: "guia-fr-bueno-2003B.html" };
