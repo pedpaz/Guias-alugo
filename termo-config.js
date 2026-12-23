@@ -547,6 +547,14 @@ window.UNIDADES["FB-2007A"] = { predio: "FR Bueno", unidade: "Apto 2007A", bairr
   acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.frbueno,
   guia: "guia-fr-bueno-2007A.html" };
 
+/* FR Bueno 1303A (Wanderson, 23/12/2026): studio de 50 m², mesma planta do 1003A, cama queen + sofá-cama de casal. */
+window.UNIDADES["FB-1303A"] = { predio: "FR Bueno", unidade: "Apto 1303A", bairro: "Setor Bueno",
+  endereco: "Av. T-9, nº 728, Setor Bueno, Goiânia/GO", capacidade: 4,
+  camas: { pt: ", em 1 cama queen e 1 sofá-cama de casal", en: ", in 1 queen bed and 1 double sofa bed", es: ", en 1 cama queen y 1 sofá cama de matrimonio" },
+  checkin: "15h", checkout: "12h",
+  acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.frbueno,
+  guia: "guia-fr-bueno-1303A.html" };
+
 /* FR Bueno 1407A (Sofia, 30/11/2026): studio com garden privativo, cama queen + sofá-cama de casal. */
 window.UNIDADES["FB-1407A"] = { predio: "FR Bueno", unidade: "Apto 1407A", bairro: "Setor Bueno",
   endereco: "Av. T-9, nº 728, Setor Bueno, Goiânia/GO", capacidade: 4,
