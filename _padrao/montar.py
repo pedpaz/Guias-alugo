@@ -139,7 +139,7 @@ UNIDADES = {
   '2007A': dict(predio='FR Bueno Municipal', arq='guia-fr-bueno-2007A.html', base_ref=None, tema='agua',
      ui=ui_unidade('Studio 2007A', 'FR Bueno Municipal · Setor Bueno, Goiânia', 15, 12, vaga_sub=FACIAL,
         extra={'pt':{'vagaVal':'282M'},'en':{'vagaVal':'282M'},'es':{'vagaVal':'282M'}})),
-  # 1303A (Wanderson, 23/12/2026): gerado do guia PUBLICADO do 2007A, sem fotos do apê até a vistoria e sem a senha (chega por mensagem); nunca remontar.
+  # 1303A (Wanderson, 23/12/2026): gerado do guia PUBLICADO do 2007A, sem fotos do apê até a vistoria; senha geral da porta no guia (Pedro, 23/12/2026: "é senha geral mesmo"); nunca remontar.
   '1303A': dict(predio='FR Bueno Municipal', arq='guia-fr-bueno-1303A.html', base_ref=None, tema='agua',
      ui=ui_unidade('Studio 1303A', 'FR Bueno Municipal · Setor Bueno, Goiânia', 15, 12, vaga_sub=FACIAL,
         extra={'pt':{'vagaVal':'153'},'en':{'vagaVal':'153'},'es':{'vagaVal':'153'}})),
