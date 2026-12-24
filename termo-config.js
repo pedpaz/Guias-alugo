@@ -485,6 +485,11 @@ window.UNIDADES = {
     checkin: "15h", checkout: "12h",
     acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
     guia: "guia-tai-803S.html" },
+  "TR-1804J": { predio: "Tai Residencial", unidade: "Apto 1804J", bairro: "Setor Bueno",
+    endereco: "R. T-53, 804, Setor Bueno, Goiânia/GO", capacidade: 4,
+    checkin: "15h", checkout: "12h",
+    acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
+    guia: "guia-tai-1804J.html" },
 
   /* ---- Blend Smart Style ---- */
   "BLE-757": { predio: "Blend Smart Style", unidade: "Apto 757", bairro: "Setor Marista",
