@@ -228,13 +228,6 @@ var AREAS = {
     es: "El control del portón de la cochera está sobre la mesa del comedor y debe dejarse en el mismo lugar al hacer el check-out." }
 };
 
-var PETS_WINNER = {
-  t: { pt: "Dos animais", en: "Pets", es: "De los animales" },
-  p: [ { pt: "Animais de estimação <b>dependem de autorização prévia</b> da aluGO, caso a caso. Animal não autorizado acarreta o custo de higienização especial da unidade.",
-         en: "Pets <b>require prior authorisation</b> from aluGO, case by case. An unauthorised animal incurs the cost of a special deep clean of the unit.",
-         es: "Las mascotas <b>requieren autorización previa</b> de aluGO, caso por caso. Un animal no autorizado genera el costo de una higienización especial de la unidad." } ]
-};
-
 function crystal(unidade, tipo){
   return { predio: "Crystal Place", unidade: unidade, bairro: "Setor Pedro Ludovico",
     endereco: "Av. Edmundo P. de Abreu, 31, Setor Pedro Ludovico, Goiânia/GO",
@@ -501,13 +494,12 @@ window.UNIDADES = {
     doc_obrigatorio: true,
     guia: "guia-blend-757.html" },
 
-  /* ---- Winner (telefone do titular obrigatório; pets com autorização) ---- */
+  /* ---- Winner (telefone do titular obrigatório) ---- */
   "WIN-503C": { predio: "Winner Sport Life", unidade: "Apto 503 · Torre Conquista", bairro: "Jardim Goiás",
     endereco: "Rua 13, nº 45, Jardim Goiás, Goiânia/GO", capacidade: 4,
     camas: { pt: ", em 1 cama king e 1 cama queen", en: ", in 1 king and 1 queen bed", es: ", en 1 cama king y 1 cama queen" },
     checkin: "15h", checkout: "12h", pede_telefone: true,
     acesso: ACESSO.fechadura, acesso2: AREAS.garagem_winner, areas_comuns: AREAS.condominio,
-    sem: ["animais"], clausulas_extra: [ PETS_WINNER ],
     guia: "guia-winner-503C.html" },
 
   /* ---- FR Bueno (fechadura digital) — o guia usa o código FRB-1003A; o sistema, FB-1003A ---- */
