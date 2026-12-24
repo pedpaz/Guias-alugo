@@ -353,7 +353,7 @@ window.UNIDADES = {
   "DS-407B": { predio: "Dna Smart", unidade: "Flat 407B", bairro: "Setor Bueno",
     endereco: "R. T-37, 2300, Setor Bueno, Goiânia/GO", capacidade: 4,
     checkin: "15h", checkout: "12h",
-    acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.condominio,
+    acesso: ACESSO.fechadura, acesso2: ACESSO.fechadura2, areas_comuns: AREAS.dna,
     guia: "guia-dna-407B.html" },
   "DS-2003B": { predio: "DNA SmartStyle", unidade: "Duplex 2003 · Torre B", bairro: "Setor Bueno",
     endereco: "R. T-37, 2300, Setor Bueno, Goiânia/GO", capacidade: 4,
