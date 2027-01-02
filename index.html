@@ -91,7 +91,7 @@ toca=d=>{if(saida(d))S.b=d;else{S.a=d;S.b=''}pinta();feito(!!S.b);raiz.querySele
 mes=k=>{const d0=dt(m+'-15');d0.setMonth(d0.getMonth()+k);const y=iso(d0).slice(0,7),n=new Date(d0.getFullYear(),d0.getMonth()+1,0).getDate(),g=el('div',{className:'dias'});
 [...'DSTQQSS'].forEach(x=>g.append(el('i',{textContent:x})));
 for(let i=1;i<=n;i++){const d=`${y}-${p2(i)}`,l=livre(d),s=saida(d),e=casas().map(h=>dia(h,d)),q=l?'livre':e.includes('fechada')?'fechada':e[0],b=el('button',{type:'button',textContent:i,disabled:!l&&!s,className:`${q}${d===S.a||d===S.b?' sel':S.b&&d>S.a&&d<S.b?' meio':''}`,onclick:()=>toca(d)});
-const c=e.length,v=e.filter(x=>x==='livre').length;if(c>1&&d>=HOJE)b.append(el('small',{textContent:'•'.repeat(v)}));
+const c=e.length,v=e.filter(x=>x==='livre').length;if(c>1)b.append(el('small',{textContent:'•'.repeat(v)}));
 b.dataset.d=d;b.setAttribute('aria-label',`${ext(d)}, ${{livre:c>1?`${v} de ${c} casas livres`:'livre',ocupada:'ocupada',fechada:'agenda ainda não aberta',passou:'já passou'}[q]}`);if(d===S.a||d===S.b)b.setAttribute('aria-pressed','true');if(i===1)b.style.gridColumnStart=dt(d).getDay()+1;g.append(b)}
 return el('div',{className:'mes'},el('b',{textContent:`${MES[d0.getMonth()]} de ${d0.getFullYear()}`}),g)},
 pinta=()=>{const v=el('button',{type:'button',className:'seta',textContent:'‹',disabled:m<=HOJE.slice(0,7),onclick:()=>passo(-1)}),f=el('button',{type:'button',className:'seta prox',textContent:'›',onclick:()=>passo(1)});v.setAttribute('aria-label','Mês anterior');f.setAttribute('aria-label','Próximo mês');raiz.replaceChildren(v,f,mes(0),mes(1))};
